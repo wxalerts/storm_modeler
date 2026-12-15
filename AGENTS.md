@@ -15,6 +15,10 @@ members. Personal preferences and machine-specific setup go in your own
   code changes). Labels: `bug`, `enhancement`, `question`, `deferred`. Put
   progress and findings in issue comments and close the issue from the PR
   (`Closes #123`).
+- **No build without an issue.** Every branch, PR and build starts from a
+  Forgejo issue: reference it in the PR (`Closes #123`, or `Refs #123` for
+  partial work). If no issue exists for the work, stop and ask the user to
+  create one (or offer to file it for them) before writing code.
 - **Public docs stay in this repo** (README, `docs/`), because outside users
   read them. Internal notes, research and runbooks for the team go in the
   private handbook wiki, https://git.thechance.family/wxalerts/handbook/wiki .
